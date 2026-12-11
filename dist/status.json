@@ -1,0 +1,236 @@
+{
+  "generated_at": "2026-12-11 07:09:33",
+  "candidates": 20,
+  "passed": 7,
+  "failed": 13,
+  "reasons": {
+    "non_json": 4,
+    "http_404": 4,
+    "ok": 7,
+    "too_few_sites": 1,
+    "connection": 3,
+    "http_401": 1
+  },
+  "items": [
+    {
+      "name": "天微4K单仓",
+      "url": "http://tvkj.top/tv4k/svip.json",
+      "source": "游侠手游接口汇总2026",
+      "http": 200,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "non_json"
+    },
+    {
+      "name": "4K接口(keluo)",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/keluo8824-cell/tvbox/refs/heads/main/4k.json",
+      "source": "飞翔下载网2026",
+      "http": 404,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "http_404"
+    },
+    {
+      "name": "小盒子4K",
+      "url": "http://xhztv.top/4k.json",
+      "source": "B站长期更新接口帖",
+      "http": 200,
+      "site_count": 53,
+      "k4_count": 6,
+      "spider_ok": false,
+      "uptime": true,
+      "reason": "ok"
+    },
+    {
+      "name": "qist自用jsm",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
+      "source": "CSDN/GitLink汇总",
+      "http": 200,
+      "site_count": 152,
+      "k4_count": 21,
+      "spider_ok": true,
+      "uptime": true,
+      "reason": "ok"
+    },
+    {
+      "name": "qist饭太硬",
+      "url": "https://qist.wyfc.qzz.io/fty.json",
+      "source": "B站接口帖",
+      "http": 200,
+      "site_count": 50,
+      "k4_count": 1,
+      "spider_ok": true,
+      "uptime": true,
+      "reason": "ok"
+    },
+    {
+      "name": "qist潇洒",
+      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+      "source": "B站接口帖",
+      "http": 200,
+      "site_count": 111,
+      "k4_count": 20,
+      "spider_ok": true,
+      "uptime": true,
+      "reason": "ok"
+    },
+    {
+      "name": "FongMi官方配置",
+      "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
+      "source": "yuan.tvbox.org",
+      "http": 200,
+      "site_count": 3,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "too_few_sites"
+    },
+    {
+      "name": "tv-player配置",
+      "url": "https://raw.githubusercontent.com/tv-player/TvBox/main/tvbox.json",
+      "source": "yuan.tvbox.org",
+      "http": 404,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "http_404"
+    },
+    {
+      "name": "xisohi mao",
+      "url": "https://raw.githubusercontent.com/xisohi/mao/main/tvbox.json",
+      "source": "yuan.tvbox.org",
+      "http": 404,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "http_404"
+    },
+    {
+      "name": "王小二",
+      "url": "https://9280.kstore.vip/newwex.json",
+      "source": "B站接口帖",
+      "http": 200,
+      "site_count": 97,
+      "k4_count": 18,
+      "spider_ok": true,
+      "uptime": true,
+      "reason": "ok"
+    },
+    {
+      "name": "koding聚合点播",
+      "url": "https://koding.appsvc.net/vod",
+      "source": "koding.appsvc.net",
+      "http": 200,
+      "site_count": 6,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": true,
+      "reason": "ok"
+    },
+    {
+      "name": "巧技tvbox",
+      "url": "http://cdn.qiaoji8.com/tvbox.json",
+      "source": "奇珀网2026",
+      "http": null,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "connection"
+    },
+    {
+      "name": "宝盒影视",
+      "url": "https://jihulab.com/ygbh1/box/-/raw/main/ys.json",
+      "source": "奇珀网/游侠",
+      "http": 200,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "non_json"
+    },
+    {
+      "name": "俊于top98",
+      "url": "http://home.jundie.top:81/top98.json",
+      "source": "GitLink汇总",
+      "http": 200,
+      "site_count": 24,
+      "k4_count": 0,
+      "spider_ok": false,
+      "uptime": true,
+      "reason": "ok"
+    },
+    {
+      "name": "Ray 100km",
+      "url": "https://100km.top/0",
+      "source": "GitLink汇总",
+      "http": null,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "connection"
+    },
+    {
+      "name": "Aoki",
+      "url": "https://aoki.fun/tvbox/Aoki",
+      "source": "游侠手游",
+      "http": null,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "connection"
+    },
+    {
+      "name": "天微单仓",
+      "url": "http://tvkj.top/tvys/svip.json",
+      "source": "游侠手游",
+      "http": 200,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "non_json"
+    },
+    {
+      "name": "七星单仓",
+      "url": "http://tvkj.top/QX/svip.json",
+      "source": "游侠手游",
+      "http": 200,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "non_json"
+    },
+    {
+      "name": "2hacc tvbox",
+      "url": "https://raw.githubusercontent.com/2hacc/TVBox/main/tvbox.json",
+      "source": "CSDN",
+      "http": 404,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "http_404"
+    },
+    {
+      "name": "jinenge容器配置",
+      "url": "https://jihulab.com/jinenge/tvbox/-/raw/main/1.json",
+      "source": "Gitee",
+      "http": 401,
+      "site_count": 0,
+      "k4_count": 0,
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "http_401"
+    }
+  ]
+}
