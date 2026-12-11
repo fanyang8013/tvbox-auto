@@ -1,6 +1,10 @@
 {
   "urls": [
     {
+      "name": "自建精选仓（每日实测）",
+      "url": "https://cdn.jsdelivr.net/gh/fanyang8013/tvbox-auto@main/dist/depot.json"
+    },
+    {
       "name": "qist自用jsm",
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
     },
