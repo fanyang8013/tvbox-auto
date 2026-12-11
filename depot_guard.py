@@ -94,13 +94,19 @@ def main():
     hs = health.get("upstreams")
     if not isinstance(hs, dict):
         hs = {}
-    seen_urls = set()
+    # build_depot 拉取失败时会把报告写成非列表结构，这里只收字典项，
+    # 拉取失败的仓根本不会出现在报告里，统一补一条 sites=0 的失败记录
+    reports = {}
     for rep in (cur.get("upstreams") or []):
-        if not isinstance(rep, dict):
-            continue
-        u = rep.get("url")
-        if u not in tops or u in seen_urls:
-            continue
+        if isinstance(rep, dict) and rep.get("url") in tops:
+            reports[rep["url"]] = rep
+    for u, nm in tops.items():
+        reports.setdefault(u, {"name": nm, "url": u, "sites": 0,
+                               "reason": "no_report"})
+    cleaned = []
+    seen_urls = set()
+    for u in tops:
+        rep = reports[u]
         seen_urls.add(u)
         rec = hs.get(u) or {"first_seen": now, "runs": 0, "ok_runs": 0,
                             "fail_streak": 0}
@@ -120,6 +126,9 @@ def main():
         fs = int(rec.get("fail_streak", 0))
         rec["status"] = "待替换" if fs >= 7 else ("不稳" if fs >= 3 else "正常")
         hs[u] = rec
+        cleaned.append({"name": rec.get("name"), "url": u, "sites": sites,
+                        "reason": rep.get("reason")})
+    cur["upstreams"] = cleaned
     health["upstreams"] = hs
     health["updated_at"] = now
     health["summary"] = {
@@ -129,6 +138,7 @@ def main():
         "dead": sum(1 for v in hs.values() if v.get("status") == "待替换"),
     }
     dump_json(args.health, health)
+    dump_json(status_path, cur)
     print("上游台账：正常 %d / 不稳 %d / 待替换 %d（本次检查到 %d 个）" %
           (health["summary"]["healthy"], health["summary"]["unstable"],
            health["summary"]["dead"], len(seen_urls)), flush=True)
