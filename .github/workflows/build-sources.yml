@@ -7,9 +7,11 @@ on:
   workflow_dispatch:
   push:
     branches: [ main ]
-    # dist 是任务自己的产出，忽略掉，避免自己提交自己触发死循环
+    # 这些是本任务自己的产出，忽略掉，避免自己提交自己触发死循环
     paths-ignore:
       - 'dist/**'
+      - 'upstream_health.json'
+      - 'upstream_candidates.csv'
 
 permissions:
   contents: write
@@ -33,15 +35,20 @@ jobs:
       - name: Build sources
         run: python build_sources.py --candidates candidates.csv --outdir dist --workers 8
 
-      # 2) 从上游抽站点逐个实测，封装自建仓 dist/depot.json，并挂到 multi.json 第一位
+      # 2) 抽站点逐个实测，封自建仓
       - name: Build depot
         run: python build_depot.py --upstreams upstreams.csv --outdir dist --top 20 --timeout 6 --workers 24
+
+      # 3) 发布闸门：缩水就回滚成品仓，同时更新上游台账
+      - name: Depot guard
+        run: python depot_guard.py --dist dist --upstreams upstreams.csv --health upstream_health.json
 
       - name: Commit result
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add dist
+          git add upstream_health.json 2>/dev/null || true
           git commit -m "auto update $(date -u +%Y-%m-%d)" || echo "no change"
           git push
 
