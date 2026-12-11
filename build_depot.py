@@ -319,9 +319,18 @@ def main():
         api = absolutize(base, str(s.get("api") or "").strip())
         if kind == "cms":
             api = norm_url(api) or api
-        if not api or api in seen:
+        if not api:
             continue
-        seen.add(api)
+        # 去重按 主机+路径 算，忽略 http/https 和 ?ac=list 这类尾巴，
+        # 同一个采集站被不同上游写成两个地址时只留一个
+        u = urlparse(api)
+        if kind == "cms" and u.hostname:
+            key = (u.hostname.lower(), u.path.rstrip("/").lower())
+        else:
+            key = ("url", api)
+        if key in seen:
+            continue
+        seen.add(key)
         site = dict(s)
         site["api"] = api
         if "ext" in site:
