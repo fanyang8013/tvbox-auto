@@ -5,13 +5,23 @@ on:
     # UTC 18:00 = 北京时间 02:00，每天一次
     - cron: '0 18 * * *'
   workflow_dispatch:
+  push:
+    branches: [ main ]
+    # dist 是任务自己的产出，忽略掉，避免自己提交自己触发死循环
+    paths-ignore:
+      - 'dist/**'
 
 permissions:
   contents: write
 
+concurrency:
+  group: build-sources
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
 
