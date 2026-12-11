@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 08:34:32",
+  "generated_at": "2026-12-11 09:20:10",
   "upstreams": [
     {
       "name": "qist自用jsm",
@@ -43,52 +43,6 @@
       "sites": 254,
       "reason": "ok"
     },
-    [
-      {
-        "name": "🐱肥猫",
-        "url": "http://koding.appsvc.net/vod_0.json",
-        "sites": 39,
-        "reason": "ok"
-      }
-    ],
-    [
-      {
-        "name": "🍚饭太硬",
-        "url": "http://koding.appsvc.net/vod_1.json",
-        "sites": 48,
-        "reason": "ok"
-      }
-    ],
-    [
-      {
-        "name": "📦小盒子4K",
-        "url": "http://koding.appsvc.net/vod_2.json",
-        "sites": 53,
-        "reason": "ok"
-      }
-    ],
-    [
-      {
-        "name": "🏠健康家用",
-        "url": "http://koding.appsvc.net/vod_3.json",
-        "sites": 54,
-        "reason": "ok"
-      }
-    ],
-    {
-      "name": "⚙️巧计线路",
-      "url": "http://koding.appsvc.net/vod_4.json",
-      "sites": 0,
-      "reason": "timeout"
-    },
-    [
-      {
-        "name": "📦盒子迷",
-        "url": "http://koding.appsvc.net/vod_5.json",
-        "sites": 60,
-        "reason": "ok"
-      }
-    ],
     {
       "name": "YuanHsing meow",
       "url": "https://raw.githubusercontent.com/YuanHsing/freed/master/TVBox/meow.json",
@@ -114,127 +68,95 @@
       "reason": "ok"
     },
     {
-      "name": "🏡小荷线路",
-      "url": "https://www.huichunniao.cn/xh/t.json",
-      "sites": 0,
-      "reason": "connection"
-    },
-    {
-      "name": "🚀小车线路",
-      "url": "https://www.huichunniao.cn/vip/ysc/t.json",
-      "sites": 0,
-      "reason": "connection"
-    },
-    {
-      "name": "🚀小荷线路备用",
-      "url": "https://raw.gitmirror.com/159ecn/xh2/main/t.json",
-      "sites": 0,
-      "reason": "connection"
-    },
-    {
-      "name": "🚀荷城茶秀88",
-      "url": "http://rihou.vip:88/荷城茶秀",
-      "sites": 0,
-      "reason": "connection"
-    },
-    {
-      "name": "🚀应用多多",
-      "url": "http://yydsys.top/duo",
-      "sites": 0,
-      "reason": "non_json"
-    },
-    {
-      "name": "🚀应用多多备用",
-      "url": "http://cdn.yydsys.top/duo",
-      "sites": 0,
-      "reason": "connection"
-    },
-    {
-      "name": "🚀cally线路",
-      "url": "https://d.kstore.space/download/4679/cally.json",
-      "sites": 0,
-      "reason": "connection"
-    },
-    {
-      "name": "🚀拾光趣乐屋",
-      "url": "https://ghps.cc/https://raw.githubusercontent.com/xmbjm/shiguang/main/shiguangdx.json",
-      "sites": 0,
-      "reason": 403
-    },
-    {
-      "name": "🚀业余线路",
-      "url": "http://111.67.195.139/yydf/yyff.json",
-      "sites": 0,
-      "reason": "timeout"
-    },
-    {
-      "name": "🚀业余线路备用",
-      "url": "https://raw.gitmirror.com/yydfys/yydf/main/yydf/yydf.json",
-      "sites": 0,
-      "reason": "connection"
-    },
-    {
       "name": "FongMi官方",
       "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
       "sites": 3,
       "reason": "ok"
     },
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason",
-    "name",
-    "url",
-    "sites",
-    "reason"
+    {
+      "name": "tv-player",
+      "url": "https://raw.githubusercontent.com/tv-player/TvBox/main/tvbox.json",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "xisohi mao",
+      "url": "https://raw.githubusercontent.com/xisohi/mao/main/tvbox.json",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "2hacc",
+      "url": "https://raw.githubusercontent.com/2hacc/TVBox/main/tvbox.json",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "keluo 4K",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/keluo8824-cell/tvbox/refs/heads/main/4k.json",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "jinenge",
+      "url": "https://jihulab.com/jinenge/tvbox/-/raw/main/1.json",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "巧技",
+      "url": "http://cdn.qiaoji8.com/tvbox.json",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "Ray 100km",
+      "url": "https://100km.top/0",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "Aoki",
+      "url": "https://aoki.fun/tvbox/Aoki",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "天微4K",
+      "url": "http://tvkj.top/tv4k/svip.json",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "砂锅多仓",
+      "url": "https://agit.ai/ddx/TVBox/raw/branch/master/d.json",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "fmys",
+      "url": "http://fmys.top/fmys.json",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "weixine",
+      "url": "https://weixine.net/ysc.json",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "zzzzz z",
+      "url": "https://zzzzz.tv/tv/z.txt",
+      "sites": 0,
+      "reason": "no_report"
+    },
+    {
+      "name": "xmbjm",
+      "url": "https://gh.con.sh/https://raw.githubusercontent.com/xmbjm/xmbjm/main/xmbjmdc.json",
+      "sites": 0,
+      "reason": "no_report"
+    }
   ],
   "stats": {
     "cms": 227,
@@ -245,11 +167,23 @@
   },
   "candidates": 197,
   "cms_tested": 179,
-  "cms_ok": 31,
+  "cms_ok": 30,
   "js_ok": 18,
   "filled_by_js": 0,
   "picked": 20,
   "items": [
+    {
+      "name": "金鹰资源(切)",
+      "api": "http://jinyingzy.com/provide/vod",
+      "kind": "cms",
+      "upstream": "YuanHsing meow",
+      "ok": true,
+      "playable": true,
+      "ms": 609,
+      "play_ms": 2790,
+      "k4": 3,
+      "items": 20
+    },
     {
       "name": "🎥┃红牛┃资源",
       "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
@@ -257,8 +191,8 @@
       "upstream": "小盒子4K",
       "ok": true,
       "playable": true,
-      "ms": 184,
-      "play_ms": 1877,
+      "ms": 245,
+      "play_ms": 1937,
       "k4": 2,
       "items": 20
     },
@@ -269,8 +203,8 @@
       "upstream": "YuanHsing meow",
       "ok": true,
       "playable": true,
-      "ms": 384,
-      "play_ms": 478,
+      "ms": 359,
+      "play_ms": 558,
       "k4": 1,
       "items": 20
     },
@@ -281,8 +215,8 @@
       "upstream": "koding",
       "ok": true,
       "playable": true,
-      "ms": 1543,
-      "play_ms": 3285,
+      "ms": 1491,
+      "play_ms": 606,
       "k4": 1,
       "items": 20
     },
@@ -293,8 +227,8 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": true,
-      "ms": 1808,
-      "play_ms": 699,
+      "ms": 1835,
+      "play_ms": 863,
       "k4": 1,
       "items": 20
     },
@@ -305,8 +239,20 @@
       "upstream": "koding",
       "ok": true,
       "playable": true,
-      "ms": 334,
-      "play_ms": 294,
+      "ms": 354,
+      "play_ms": 347,
+      "k4": 0,
+      "items": 20
+    },
+    {
+      "name": "百度",
+      "api": "https://api.apibdzy.com/api.php/provide/vod?ac=list",
+      "kind": "cms",
+      "upstream": "qist自用jsm",
+      "ok": true,
+      "playable": true,
+      "ms": 384,
+      "play_ms": 412,
       "k4": 0,
       "items": 20
     },
@@ -317,8 +263,8 @@
       "upstream": "小盒子4K",
       "ok": true,
       "playable": true,
-      "ms": 430,
-      "play_ms": 520,
+      "ms": 433,
+      "play_ms": 493,
       "k4": 0,
       "items": 20
     },
@@ -329,8 +275,8 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": true,
-      "ms": 741,
-      "play_ms": 577,
+      "ms": 835,
+      "play_ms": 512,
       "k4": 0,
       "items": 20
     },
@@ -341,7 +287,7 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": false,
-      "ms": 94,
+      "ms": 117,
       "play_ms": 0,
       "k4": 20,
       "items": 20
@@ -353,7 +299,7 @@
       "upstream": "YuanHsing meow",
       "ok": true,
       "playable": false,
-      "ms": 452,
+      "ms": 690,
       "play_ms": 0,
       "k4": 20,
       "items": 20
@@ -365,19 +311,7 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": false,
-      "ms": 1489,
-      "play_ms": 0,
-      "k4": 20,
-      "items": 20
-    },
-    {
-      "name": "影视 • 建安",
-      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
-      "kind": "cms",
-      "upstream": "qist自用jsm",
-      "ok": true,
-      "playable": false,
-      "ms": 1619,
+      "ms": 1716,
       "play_ms": 0,
       "k4": 20,
       "items": 20
@@ -389,7 +323,19 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": false,
-      "ms": 2229,
+      "ms": 1881,
+      "play_ms": 0,
+      "k4": 20,
+      "items": 20
+    },
+    {
+      "name": "影视 • 建安",
+      "api": "http://154.219.117.232:9981/jacloudapi.php/provide/vod",
+      "kind": "cms",
+      "upstream": "qist自用jsm",
+      "ok": true,
+      "playable": false,
+      "ms": 5900,
       "play_ms": 0,
       "k4": 20,
       "items": 20
@@ -401,21 +347,9 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": false,
-      "ms": 1092,
+      "ms": 1146,
       "play_ms": 0,
       "k4": 12,
-      "items": 20
-    },
-    {
-      "name": "🎥┃光速┃资源",
-      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
-      "kind": "cms",
-      "upstream": "小盒子4K",
-      "ok": true,
-      "playable": false,
-      "ms": 173,
-      "play_ms": 0,
-      "k4": 3,
       "items": 20
     },
     {
@@ -425,19 +359,19 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": false,
-      "ms": 203,
+      "ms": 242,
       "play_ms": 0,
       "k4": 3,
       "items": 20
     },
     {
-      "name": "金鹰资源(切)",
-      "api": "http://jinyingzy.com/provide/vod",
+      "name": "🎥┃光速┃资源",
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/",
       "kind": "cms",
-      "upstream": "YuanHsing meow",
+      "upstream": "小盒子4K",
       "ok": true,
       "playable": false,
-      "ms": 236,
+      "ms": 305,
       "play_ms": 0,
       "k4": 3,
       "items": 20
@@ -449,7 +383,7 @@
       "upstream": "小盒子4K",
       "ok": true,
       "playable": false,
-      "ms": 365,
+      "ms": 336,
       "play_ms": 0,
       "k4": 3,
       "items": 20
@@ -461,7 +395,7 @@
       "upstream": "YuanHsing meow",
       "ok": true,
       "playable": false,
-      "ms": 621,
+      "ms": 567,
       "play_ms": 0,
       "k4": 3,
       "items": 20
@@ -473,19 +407,7 @@
       "upstream": "YuanHsing meow",
       "ok": true,
       "playable": false,
-      "ms": 387,
-      "play_ms": 0,
-      "k4": 1,
-      "items": 20
-    },
-    {
-      "name": "影视 • 无尽",
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "kind": "cms",
-      "upstream": "qist自用jsm",
-      "ok": true,
-      "playable": false,
-      "ms": 407,
+      "ms": 353,
       "play_ms": 0,
       "k4": 1,
       "items": 20
