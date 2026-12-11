@@ -53,7 +53,7 @@ def norm_url(url):
 
 
 def strip_jsonc(text):
-    """去 // /* */ # 注释、尾逗号，并把字符串内的裸换行转义（TVBox 配置常见）。"""
+    """去 // /* */ # 注释，并把字符串内的裸换行转义（TVBox 配置常见）。"""
     out, i, n = [], 0, len(text)
     in_str = esc = False
     ctrl = {"\n": "\\n", "\r": "\\r", "\t": "\\t"}
@@ -81,7 +81,21 @@ def strip_jsonc(text):
         if ch == "#":
             j = text.find("\n", i); i = n if j < 0 else j + 1; continue
         out.append(ch); i += 1
-    return re.sub(r",\s*([}\])", r"\1", "".join(out))
+
+    chars = "".join(out)
+    res, i, n = [], 0, len(chars)
+    while i < n:
+        c = chars[i]
+        if c == ",":
+            j = i + 1
+            while j < n and chars[j].isspace():
+                j += 1
+            if j < n and chars[j] in "}]":
+                i += 1
+                continue
+        res.append(c)
+        i += 1
+    return "".join(res)
 
 
 def parse_cfg(body):
