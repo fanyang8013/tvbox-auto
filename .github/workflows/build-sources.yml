@@ -39,3 +39,10 @@ jobs:
           git add dist
           git commit -m "auto update $(date -u +%Y-%m-%d)" || echo "no change"
           git push
+
+      # jsDelivr 对分支地址有缓存，不清的话电视端会拿到旧文件
+      - name: Purge jsDelivr cache
+        run: |
+          curl -s "https://purge.jsdelivr.net/gh/fanyang8013/tvbox-auto@main/dist/multi.json" || true
+          curl -s "https://purge.jsdelivr.net/gh/fanyang8013/tvbox-auto@main/dist/single_best.json" || true
+          curl -s "https://purge.jsdelivr.net/gh/fanyang8013/tvbox-auto@main/dist/status.json" || true
