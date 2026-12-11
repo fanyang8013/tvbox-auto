@@ -1,0 +1,28 @@
+{
+  "urls": [
+    {
+      "name": "王小二",
+      "url": "https://9280.kstore.vip/newwex.json"
+    },
+    {
+      "name": "qist自用jsm",
+      "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json"
+    },
+    {
+      "name": "qist潇洒",
+      "url": "https://qist.wyfc.qzz.io/xiaosa/api.json"
+    },
+    {
+      "name": "小盒子4K",
+      "url": "http://xhztv.top/4k.json"
+    },
+    {
+      "name": "qist饭太硬",
+      "url": "https://qist.wyfc.qzz.io/fty.json"
+    },
+    {
+      "name": "俊于top98",
+      "url": "http://home.jundie.top:81/top98.json"
+    }
+  ]
+}
