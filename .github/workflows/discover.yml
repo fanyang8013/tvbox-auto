@@ -1,0 +1,42 @@
+name: discover-upstreams
+
+on:
+  schedule:
+    # UTC 周日 18:30 = 北京时间 周一 02:30，每周一次
+    - cron: '30 18 * * 0'
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+    paths:
+      - 'discover_upstreams.py'
+      - '.github/workflows/discover.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discover-upstreams
+  cancel-in-progress: false
+
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      # 从已有仓的 urls 字段里挖新仓地址，体检后写进候选表，不自动并入
+      - name: Discover
+        run: python discover_upstreams.py --upstreams upstreams.csv --out upstream_candidates.csv --depth 2 --timeout 6
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add upstream_candidates.csv
+          git commit -m "discover upstreams $(date -u +%Y-%m-%d)" || echo "no change"
+          git push
