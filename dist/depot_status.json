@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14 07:27:05",
+  "generated_at": "2026-12-15 13:46:00",
   "upstreams": [
     {
       "name": "qist自用jsm",
@@ -173,14 +173,26 @@
   "picked": 20,
   "items": [
     {
+      "name": "🎥┃红牛┃资源",
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "kind": "cms",
+      "upstream": "小盒子4K",
+      "ok": true,
+      "playable": true,
+      "ms": 196,
+      "play_ms": 2153,
+      "k4": 2,
+      "items": 20
+    },
+    {
       "name": "樱花资源(切)",
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod/",
       "kind": "cms",
       "upstream": "YuanHsing meow",
       "ok": true,
       "playable": true,
-      "ms": 532,
-      "play_ms": 362,
+      "ms": 489,
+      "play_ms": 357,
       "k4": 1,
       "items": 20
     },
@@ -191,8 +203,8 @@
       "upstream": "koding",
       "ok": true,
       "playable": true,
-      "ms": 708,
-      "play_ms": 594,
+      "ms": 582,
+      "play_ms": 627,
       "k4": 1,
       "items": 20
     },
@@ -203,21 +215,9 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": true,
-      "ms": 1107,
-      "play_ms": 1655,
+      "ms": 1116,
+      "play_ms": 2705,
       "k4": 1,
-      "items": 20
-    },
-    {
-      "name": "影视 • 魔都",
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "kind": "cms",
-      "upstream": "qist自用jsm",
-      "ok": true,
-      "playable": true,
-      "ms": 298,
-      "play_ms": 645,
-      "k4": 0,
       "items": 20
     },
     {
@@ -227,8 +227,8 @@
       "upstream": "小盒子4K",
       "ok": true,
       "playable": true,
-      "ms": 373,
-      "play_ms": 502,
+      "ms": 357,
+      "play_ms": 356,
       "k4": 0,
       "items": 20
     },
@@ -239,8 +239,20 @@
       "upstream": "koding",
       "ok": true,
       "playable": true,
-      "ms": 413,
-      "play_ms": 336,
+      "ms": 382,
+      "play_ms": 261,
+      "k4": 0,
+      "items": 20
+    },
+    {
+      "name": "影视 • 魔都",
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "kind": "cms",
+      "upstream": "qist自用jsm",
+      "ok": true,
+      "playable": true,
+      "ms": 540,
+      "play_ms": 532,
       "k4": 0,
       "items": 20
     },
@@ -251,19 +263,7 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": false,
-      "ms": 105,
-      "play_ms": 0,
-      "k4": 20,
-      "items": 20
-    },
-    {
-      "name": "影视 • 无尽",
-      "api": "https://api.wujinapi.com/api.php/provide/vod/",
-      "kind": "cms",
-      "upstream": "qist自用jsm",
-      "ok": true,
-      "playable": false,
-      "ms": 352,
+      "ms": 298,
       "play_ms": 0,
       "k4": 20,
       "items": 20
@@ -275,7 +275,19 @@
       "upstream": "YuanHsing meow",
       "ok": true,
       "playable": false,
-      "ms": 371,
+      "ms": 367,
+      "play_ms": 0,
+      "k4": 20,
+      "items": 20
+    },
+    {
+      "name": "影视 • 无尽",
+      "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "kind": "cms",
+      "upstream": "qist自用jsm",
+      "ok": true,
+      "playable": false,
+      "ms": 372,
       "play_ms": 0,
       "k4": 20,
       "items": 20
@@ -287,7 +299,7 @@
       "upstream": "YuanHsing meow",
       "ok": true,
       "playable": false,
-      "ms": 570,
+      "ms": 650,
       "play_ms": 0,
       "k4": 20,
       "items": 20
@@ -299,7 +311,7 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": false,
-      "ms": 1645,
+      "ms": 1335,
       "play_ms": 0,
       "k4": 20,
       "items": 20
@@ -311,7 +323,7 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": false,
-      "ms": 1995,
+      "ms": 1512,
       "play_ms": 0,
       "k4": 20,
       "items": 20
@@ -323,7 +335,7 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": false,
-      "ms": 2378,
+      "ms": 1975,
       "play_ms": 0,
       "k4": 20,
       "items": 20
@@ -335,7 +347,7 @@
       "upstream": "qist自用jsm",
       "ok": true,
       "playable": false,
-      "ms": 1152,
+      "ms": 859,
       "play_ms": 0,
       "k4": 12,
       "items": 20
@@ -347,43 +359,7 @@
       "upstream": "小盒子4K",
       "ok": true,
       "playable": false,
-      "ms": 159,
-      "play_ms": 0,
-      "k4": 3,
-      "items": 20
-    },
-    {
-      "name": "影视 • 极速[直连]",
-      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
-      "kind": "cms",
-      "upstream": "qist自用jsm",
-      "ok": true,
-      "playable": false,
-      "ms": 182,
-      "play_ms": 0,
-      "k4": 3,
-      "items": 20
-    },
-    {
-      "name": "金鹰资源(切)",
-      "api": "http://jinyingzy.com/provide/vod",
-      "kind": "cms",
-      "upstream": "YuanHsing meow",
-      "ok": true,
-      "playable": false,
-      "ms": 261,
-      "play_ms": 0,
-      "k4": 3,
-      "items": 20
-    },
-    {
-      "name": "🎥┃豪华┃资源",
-      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
-      "kind": "cms",
-      "upstream": "小盒子4K",
-      "ok": true,
-      "playable": false,
-      "ms": 363,
+      "ms": 118,
       "play_ms": 0,
       "k4": 3,
       "items": 20
@@ -395,21 +371,45 @@
       "upstream": "YuanHsing meow",
       "ok": true,
       "playable": false,
-      "ms": 514,
+      "ms": 173,
       "play_ms": 0,
       "k4": 3,
       "items": 20
     },
     {
-      "name": "🎥┃红牛┃资源",
-      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "name": "影视 • 极速[直连]",
+      "api": "https://jszyapi.com/api.php/provide/vod/?ac=list",
+      "kind": "cms",
+      "upstream": "qist自用jsm",
+      "ok": true,
+      "playable": false,
+      "ms": 280,
+      "play_ms": 0,
+      "k4": 3,
+      "items": 20
+    },
+    {
+      "name": "🎥┃豪华┃资源",
+      "api": "https://hhzyapi.com/api.php/provide/vod/?ac=list",
       "kind": "cms",
       "upstream": "小盒子4K",
       "ok": true,
       "playable": false,
-      "ms": 283,
+      "ms": 332,
       "play_ms": 0,
-      "k4": 2,
+      "k4": 3,
+      "items": 20
+    },
+    {
+      "name": "金鹰资源(切)",
+      "api": "http://jinyingzy.com/provide/vod",
+      "kind": "cms",
+      "upstream": "YuanHsing meow",
+      "ok": true,
+      "playable": false,
+      "ms": 552,
+      "play_ms": 0,
+      "k4": 3,
       "items": 20
     }
   ],
