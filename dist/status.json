@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 00:08:01",
+  "generated_at": "2026-12-22 22:47:31",
   "candidates": 20,
   "passed": 7,
   "failed": 13,
@@ -49,8 +49,8 @@
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
       "source": "CSDN/GitLink汇总",
       "http": 200,
-      "site_count": 153,
-      "k4_count": 21,
+      "site_count": 152,
+      "k4_count": 20,
       "spider_ok": true,
       "uptime": true,
       "reason": "ok"
@@ -71,8 +71,8 @@
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "source": "B站接口帖",
       "http": 200,
-      "site_count": 111,
-      "k4_count": 20,
+      "site_count": 110,
+      "k4_count": 19,
       "spider_ok": true,
       "uptime": true,
       "reason": "ok"
