@@ -1,14 +1,13 @@
 {
-  "generated_at": "2026-12-20 21:10:59",
+  "generated_at": "2026-12-22 00:08:01",
   "candidates": 20,
   "passed": 7,
   "failed": 13,
   "reasons": {
     "non_json": 4,
-    "http_404": 4,
+    "http_404": 6,
     "ok": 7,
-    "too_few_sites": 1,
-    "connection": 3,
+    "connection": 2,
     "http_401": 1
   },
   "items": [
@@ -82,12 +81,12 @@
       "name": "FongMi官方配置",
       "url": "https://raw.githubusercontent.com/FongMi/CatVodSpider/main/json/config.json",
       "source": "yuan.tvbox.org",
-      "http": 200,
-      "site_count": 2,
+      "http": 404,
+      "site_count": 0,
       "k4_count": 0,
       "spider_ok": null,
       "uptime": false,
-      "reason": "too_few_sites"
+      "reason": "http_404"
     },
     {
       "name": "tv-player配置",
@@ -170,12 +169,12 @@
       "name": "Ray 100km",
       "url": "https://100km.top/0",
       "source": "GitLink汇总",
-      "http": null,
+      "http": 404,
       "site_count": 0,
       "k4_count": 0,
       "spider_ok": null,
       "uptime": false,
-      "reason": "connection"
+      "reason": "http_404"
     },
     {
       "name": "Aoki",
