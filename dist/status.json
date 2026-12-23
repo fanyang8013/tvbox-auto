@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 22:47:31",
+  "generated_at": "2026-12-23 22:38:26",
   "candidates": 20,
   "passed": 7,
   "failed": 13,
@@ -115,7 +115,7 @@
       "url": "https://9280.kstore.vip/newwex.json",
       "source": "B站接口帖",
       "http": 200,
-      "site_count": 98,
+      "site_count": 99,
       "k4_count": 18,
       "spider_ok": true,
       "uptime": true,
