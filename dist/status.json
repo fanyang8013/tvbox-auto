@@ -1,13 +1,14 @@
 {
-  "generated_at": "2026-12-23 22:38:26",
+  "generated_at": "2026-12-24 22:33:01",
   "candidates": 20,
-  "passed": 7,
-  "failed": 13,
+  "passed": 6,
+  "failed": 14,
   "reasons": {
     "non_json": 4,
     "http_404": 6,
-    "ok": 7,
+    "ok": 6,
     "connection": 2,
+    "http_500": 1,
     "http_401": 1
   },
   "items": [
@@ -49,7 +50,7 @@
       "url": "https://raw.githubusercontent.com/qist/tvbox/master/jsm.json",
       "source": "CSDN/GitLink汇总",
       "http": 200,
-      "site_count": 152,
+      "site_count": 154,
       "k4_count": 20,
       "spider_ok": true,
       "uptime": true,
@@ -71,7 +72,7 @@
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "source": "B站接口帖",
       "http": 200,
-      "site_count": 110,
+      "site_count": 112,
       "k4_count": 19,
       "spider_ok": true,
       "uptime": true,
@@ -158,12 +159,12 @@
       "name": "俊于top98",
       "url": "http://home.jundie.top:81/top98.json",
       "source": "GitLink汇总",
-      "http": 200,
-      "site_count": 24,
+      "http": 500,
+      "site_count": 0,
       "k4_count": 0,
-      "spider_ok": false,
-      "uptime": true,
-      "reason": "ok"
+      "spider_ok": null,
+      "uptime": false,
+      "reason": "http_500"
     },
     {
       "name": "Ray 100km",
