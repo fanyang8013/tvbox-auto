@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 22:33:01",
+  "generated_at": "2026-12-25 22:32:06",
   "candidates": 20,
   "passed": 6,
   "failed": 14,
@@ -8,7 +8,7 @@
     "http_404": 6,
     "ok": 6,
     "connection": 2,
-    "http_500": 1,
+    "timeout": 1,
     "http_401": 1
   },
   "items": [
@@ -159,12 +159,12 @@
       "name": "俊于top98",
       "url": "http://home.jundie.top:81/top98.json",
       "source": "GitLink汇总",
-      "http": 500,
+      "http": null,
       "site_count": 0,
       "k4_count": 0,
       "spider_ok": null,
       "uptime": false,
-      "reason": "http_500"
+      "reason": "timeout"
     },
     {
       "name": "Ray 100km",
