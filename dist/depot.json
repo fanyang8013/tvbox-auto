@@ -2,6 +2,26 @@
   "name": "自建精选仓",
   "sites": [
     {
+      "key": "hnzy",
+      "name": "🎥┃红牛┃资源",
+      "type": 1,
+      "api": "https://www.hongniuzy2.com/api.php/provide/vod/",
+      "searchable": 1,
+      "filterable": 0,
+      "categories": [
+        "欧美剧",
+        "韩剧",
+        "日剧",
+        "动作片",
+        "喜剧片",
+        "爱情片",
+        "科幻片",
+        "恐怖片",
+        "剧情片",
+        "战争片"
+      ]
+    },
+    {
       "key": "樱花资源",
       "name": "樱花资源(切)",
       "type": 1,
@@ -79,16 +99,6 @@
       ]
     },
     {
-      "key": "modu",
-      "name": "影视 • 魔都",
-      "type": 1,
-      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-    {
       "key": "无水印采集",
       "name": "🐝┃纯净┃采集",
       "type": 1,
@@ -133,10 +143,30 @@
       ]
     },
     {
+      "key": "modu",
+      "name": "影视 • 魔都",
+      "type": 1,
+      "api": "https://caiji.moduapi.cc/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
       "key": "wujin",
       "name": "影视 • 无尽",
       "type": 1,
       "api": "https://api.wujinapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
+    },
+    {
+      "key": "zuidazy",
+      "name": "影视 • 最大",
+      "type": 1,
+      "api": "https://api.zuidapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
@@ -151,14 +181,12 @@
       "quickSearch": 1
     },
     {
-      "key": "zuidazy",
-      "name": "影视 • 最大",
+      "key": "1080资源库",
+      "name": "1080资源库(切)",
       "type": 1,
-      "api": "https://api.zuidapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
+      "api": "https://api.1080zyku.com/inc/api_mac10.php",
+      "searchable": 0,
+      "quickSearch": 0
     },
     {
       "key": "量子",
@@ -195,12 +223,14 @@
       ]
     },
     {
-      "key": "1080资源库",
-      "name": "1080资源库(切)",
+      "key": "juliang",
+      "name": "影视 • 巨量",
       "type": 1,
-      "api": "https://api.1080zyku.com/inc/api_mac10.php",
-      "searchable": 0,
-      "quickSearch": 0
+      "api": "https://api.juliang.live/api/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "changeable": 1
     },
     {
       "key": "建安采集",
@@ -241,16 +271,6 @@
       ]
     },
     {
-      "key": "juliang",
-      "name": "影视 • 巨量",
-      "type": 1,
-      "api": "https://api.juliang.live/api/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1
-    },
-    {
       "key": "暴風",
       "name": "影视 • 暴風[直连]",
       "type": 1,
@@ -277,14 +297,6 @@
         "剧情片",
         "战争片"
       ]
-    },
-    {
-      "key": "金鹰资源",
-      "name": "金鹰资源(切)",
-      "type": 1,
-      "api": "http://jinyingzy.com/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1
     },
     {
       "key": "极速资源",
@@ -330,14 +342,6 @@
       }
     },
     {
-      "key": "新浪资源",
-      "name": "新浪资源(切)",
-      "type": 1,
-      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1
-    },
-    {
       "key": "豪华资源",
       "name": "🎥┃豪华┃资源",
       "type": 1,
@@ -371,6 +375,14 @@
         "港台综艺",
         "欧美综艺"
       ]
+    },
+    {
+      "key": "新浪资源",
+      "name": "新浪资源(切)",
+      "type": 1,
+      "api": "http://api.xinlangapi.com/xinlangapi.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1
     }
   ],
   "parses": [],
